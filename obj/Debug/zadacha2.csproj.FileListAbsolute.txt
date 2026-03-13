@@ -1,0 +1,13 @@
+C:\Users\ahmad\zadacha2\zadacha2\bin\Debug\zadacha2.exe.config
+C:\Users\ahmad\zadacha2\zadacha2\bin\Debug\zadacha2.exe
+C:\Users\ahmad\zadacha2\zadacha2\bin\Debug\zadacha2.pdb
+C:\Users\ahmad\zadacha2\zadacha2\obj\Debug\zadacha2.csproj.AssemblyReference.cache
+C:\Users\ahmad\zadacha2\zadacha2\obj\Debug\zadacha2.Form1.resources
+C:\Users\ahmad\zadacha2\zadacha2\obj\Debug\zadacha2.hellomethod.resources
+C:\Users\ahmad\zadacha2\zadacha2\obj\Debug\zadacha2.Properties.Resources.resources
+C:\Users\ahmad\zadacha2\zadacha2\obj\Debug\zadacha2.csproj.GenerateResource.cache
+C:\Users\ahmad\zadacha2\zadacha2\obj\Debug\zadacha2.csproj.CoreCompileInputs.cache
+C:\Users\ahmad\zadacha2\zadacha2\obj\Debug\zadacha2.exe
+C:\Users\ahmad\zadacha2\zadacha2\obj\Debug\zadacha2.pdb
+C:\Users\ahmad\zadacha2\zadacha2\obj\Debug\zadacha2.exe.config
+C:\Users\ahmad\zadacha2\zadacha2\obj\Debug\zadacha2.Birthday.resources
